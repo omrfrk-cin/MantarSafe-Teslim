@@ -1,0 +1,149 @@
+{
+  "classes": 51,
+  "training": 10602,
+  "validation": 2266,
+  "lobster_training": 149,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.506245493888855,
+      "accuracy": 0.6297440528869629
+    },
+    {
+      "epoch": 2,
+      "loss": 1.4370394945144653,
+      "accuracy": 0.6398940682411194
+    },
+    {
+      "epoch": 3,
+      "loss": 1.3967902660369873,
+      "accuracy": 0.6509267687797546
+    },
+    {
+      "epoch": 4,
+      "loss": 1.3764430284500122,
+      "accuracy": 0.6456310749053955
+    },
+    {
+      "epoch": 5,
+      "loss": 1.3652393817901611,
+      "accuracy": 0.6540158987045288
+    },
+    {
+      "epoch": 6,
+      "loss": 1.361954689025879,
+      "accuracy": 0.6535745859146118
+    },
+    {
+      "epoch": 7,
+      "loss": 1.3509387969970703,
+      "accuracy": 0.6522506475448608
+    },
+    {
+      "epoch": 8,
+      "loss": 1.3587411642074585,
+      "accuracy": 0.656663715839386
+    },
+    {
+      "epoch": 9,
+      "loss": 1.3544739484786987,
+      "accuracy": 0.6522506475448608
+    },
+    {
+      "epoch": 10,
+      "loss": 1.3520910739898682,
+      "accuracy": 0.655339777469635
+    },
+    {
+      "epoch": 11,
+      "loss": 1.3542393445968628,
+      "accuracy": 0.655339777469635
+    },
+    {
+      "epoch": 12,
+      "loss": 1.3541903495788574,
+      "accuracy": 0.6531332731246948
+    }
+  ],
+  "common_test": {
+    "old": {
+      "n": 2240,
+      "correct": 1289,
+      "accuracy": 0.5754464285714286,
+      "balanced_accuracy": 0.5757437833259876,
+      "macro_f1": 0.5713953464289666
+    },
+    "new": {
+      "n": 2240,
+      "correct": 1465,
+      "accuracy": 0.6540178571428571,
+      "balanced_accuracy": 0.6529962977366415,
+      "macro_f1": 0.6413382329247854
+    }
+  },
+  "focused_test": {
+    "Hypomyces lactifluorum": {
+      "n": 25,
+      "old_correct": 0,
+      "new_correct": 21,
+      "old_predictions": {
+        "Lactarius deliciosus": 5,
+        "Cantharellus cibarius": 2,
+        "Clathrus ruber": 2,
+        "Flammulina velutipes": 3,
+        "Hygrocybe conica": 3,
+        "Russula emetica": 1,
+        "Stereum hirsutum": 1,
+        "Laetiporus sulphureus": 3,
+        "Ganoderma lucidum": 3,
+        "Verpa bohemica": 1,
+        "Fistulina hepatica": 1
+      },
+      "new_predictions": {
+        "Hypomyces lactifluorum": 21,
+        "Cantharellus cibarius": 1,
+        "Lactarius deliciosus": 1,
+        "Flammulina velutipes": 1,
+        "Fistulina hepatica": 1
+      }
+    },
+    "Morchella esculenta": {
+      "n": 35,
+      "old_correct": 23,
+      "new_correct": 33,
+      "old_predictions": {
+        "Morchella esculenta": 23,
+        "Verpa bohemica": 9,
+        "Clathrus ruber": 1,
+        "Boletus edulis": 1,
+        "Phallus impudicus": 1
+      },
+      "new_predictions": {
+        "Morchella esculenta": 33,
+        "Verpa bohemica": 1,
+        "Boletus edulis": 1
+      }
+    },
+    "Verpa bohemica": {
+      "n": 35,
+      "old_correct": 29,
+      "new_correct": 28,
+      "old_predictions": {
+        "Verpa bohemica": 29,
+        "Morchella esculenta": 2,
+        "Phallus impudicus": 1,
+        "Schizophyllum commune": 1,
+        "Boletus edulis": 1,
+        "Pluteus cervinus": 1
+      },
+      "new_predictions": {
+        "Verpa bohemica": 28,
+        "Morchella esculenta": 3,
+        "Hebeloma crustuliniforme": 1,
+        "Schizophyllum commune": 1,
+        "Boletus edulis": 1,
+        "Pluteus cervinus": 1
+      }
+    }
+  }
+}

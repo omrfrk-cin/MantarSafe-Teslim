@@ -1,0 +1,82 @@
+{
+  "n": 30,
+  "accuracy": 0.7333333333333333,
+  "balanced_accuracy": 0.7333333333333333,
+  "top3": 0.9333333333333333,
+  "batch_ms_per_image": 9.767309733373017,
+  "report": {
+    "Amanita muscaria": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Amanita phalloides": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Boletus edulis": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "Cantharellus cibarius": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "Clathrus ruber": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 3.0
+    },
+    "Coprinus comatus": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "Lycoperdon perlatum": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "Pleurotus ostreatus": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "Schizophyllum commune": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.3333333333333333,
+      "support": 3.0
+    },
+    "Trametes versicolor": {
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "accuracy": 0.7333333333333333,
+    "macro avg": {
+      "precision": 0.7816666666666666,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.7323809523809524,
+      "support": 30.0
+    },
+    "weighted avg": {
+      "precision": 0.7816666666666666,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.7323809523809524,
+      "support": 30.0
+    }
+  }
+}

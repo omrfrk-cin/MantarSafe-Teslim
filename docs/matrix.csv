@@ -1,0 +1,11 @@
+,Amanita muscaria,Amanita phalloides,Boletus edulis,Cantharellus cibarius,Clathrus ruber,Coprinus comatus,Lycoperdon perlatum,Pleurotus ostreatus,Schizophyllum commune,Trametes versicolor
+Amanita muscaria,3,0,0,0,0,0,0,0,0,0
+Amanita phalloides,0,3,0,0,0,0,0,0,0,0
+Boletus edulis,0,0,2,0,0,0,0,0,1,0
+Cantharellus cibarius,0,0,0,3,0,0,0,0,0,0
+Clathrus ruber,0,0,0,0,3,0,0,0,0,0
+Coprinus comatus,0,0,0,0,1,2,0,0,0,0
+Lycoperdon perlatum,0,0,1,0,0,1,1,0,0,0
+Pleurotus ostreatus,0,0,0,0,0,0,0,2,0,1
+Schizophyllum commune,0,0,0,0,0,0,0,0,1,2
+Trametes versicolor,0,0,0,0,0,0,0,0,1,2
